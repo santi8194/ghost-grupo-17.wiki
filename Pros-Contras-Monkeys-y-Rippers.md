@@ -4,7 +4,10 @@ El primer encuentro con los scripts resultó desafiante, debido a la presencia d
 
 Una vez lograda la primera ejecución del monkey con éxito, el paso a seguir fue correrlo iterativamente con diferentes semillas (seed) hasta encontrar un error. El problema hallado en este punto fue que, en múltiples ocasiones, el monkey notificaba errores que realmente no eran errores.
 
-<PONER AQUI EJEMPLO>
+Por ejemplo, aquí generó un error al tratar de darle doble click a un elemento al que no se le puede dar:
+
+![image](https://user-images.githubusercontent.com/17149432/235278261-805dae03-9a1d-4482-bfcd-682094a9af3b.png)
+
 
 Finalmente después de analizar cuidadosamente los resultados generados por el monkey, logramos identificar únicamente una incidencia válida.
 
@@ -14,7 +17,15 @@ El inicio del trabajo con el script fue complicado debido a la existencia de var
 
 Una vez lograda la ejecución del Ripper nos presentó un error propio de Ghost. Tras repetir la ejecución en múltiples ocasiones, se ha concluido que el Ripper es menos personalizable y aletorio que el Monkey, pues siempre se obtuvo el mismo resultado.
 
-<PONER EJEMPLO ERROR>
+Esta fue la gráfica generada en cada iteración:
+
+![image](https://user-images.githubusercontent.com/17149432/235278124-728a4416-1e36-408f-93cb-d410ec118725.png)
+
+Y ese el error respectivo:
+
+![image](https://user-images.githubusercontent.com/17149432/235278154-274e3478-bc7b-4881-a08d-0a3c7ebbfb4e.png)
+
+
 
 # Pros y Contras
 ## Pros de Monkeys:
