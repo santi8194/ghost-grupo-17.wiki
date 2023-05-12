@@ -20,14 +20,16 @@ Por lo tanto, las dos APIs de automatización se encontraban en un estado de esp
 •	Kraken:  los escenarios de creación, actualización y eliminación de TAGS se ejecutaron con errores puesto que se ha utilizado la búsqueda del botón "save" por el “class” y estos han cambiado con respecto a la nueva versión.
 
 el escenario intenta buscar el boton "save" por "class" y esta ha cambiado
-![P13 4 Información tag v4 44 0](https://github.com/santi8194/ghost-grupo-17/assets/123476242/8e0a8b84-9da0-429b-b82d-e1a6bfd3f37a)
+
+![Error](https://github.com/santi8194/ghost-grupo-17/assets/123476242/9602f54a-7278-466a-9735-c428a8033cf2)
 
 
 
 •	Los escenarios de cambio de contraseña y deshabilitar usuario, han fallado puesto que la funcionalidad ha cambiado completamente.
 
 el escenario intenta buscar la opción de menu "Staff" y esta no existe
-![P14 1 Login v4 44 0](https://github.com/santi8194/ghost-grupo-17/assets/123476242/d53ba5e8-43bf-46ed-9d2e-569e98393099)
+![Autenticación](https://github.com/santi8194/ghost-grupo-17/assets/123476242/80427416-ca95-4f8d-b249-c6382603c260)
+
 
 ## P16 al P20
 Las pruebas de los escenarios P16 a P20 fallaron por 2 razones principalmente, tanto en Cypress como en Kraken. La primera es porque en la versión 4.44.0 ya no existe una pestaña llamada *Staff* para administrar los participantes en  la elaboración de la página web, ahora esta sección se llama *Members* (Las APIs de automatización no encuentran la sección) y cumplen con las mismas funcionalidades.
