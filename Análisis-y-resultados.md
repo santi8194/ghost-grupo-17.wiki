@@ -26,6 +26,7 @@ Los escenarios de creación, actualización y eliminación de TAGS se ejecutaron
 ![Error](https://github.com/santi8194/ghost-grupo-17/assets/123476242/9602f54a-7278-466a-9735-c428a8033cf2)
 
 * Los escenarios de cambio de contraseña y deshabilitar usuario, han fallado puesto que la funcionalidad ha cambiado completamente. El escenario intenta buscar la opción de menu "Staff" y esta no existe
+
 ![Autenticación](https://github.com/santi8194/ghost-grupo-17/assets/123476242/80427416-ca95-4f8d-b249-c6382603c260)
 
 
