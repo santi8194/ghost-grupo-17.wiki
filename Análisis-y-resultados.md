@@ -6,9 +6,11 @@ Al correr los escenarios P1 la P5 en la nueva versión de Ghost 4.44.0, todos fa
 ## P1 al P10
 Estos escenarios están centrados en las operaciones CRUD de páginas. Tanto en Kraken como en Cypress, todos estos escenarios presentan un fallo común en un paso específico: la creación de una página. Este problema se debe a que, en la versión 3.41.1 de Ghost, se busca el campo de entrada del título utilizando el valor que tiene en su placeholder, el cual es Page Title, tal como se puede observar en la imagen:
 
+![image](https://github.com/santi8194/ghost-grupo-17/assets/17149432/057cd7c9-9a30-43f4-826a-9cd01aca3274)
 
 Sin embargo, en la versión 4.44.0 de Ghost, este campo de entrada su valor en el placeholder es de Page title, es decir, con title en minúscula, como se muestra en la imagen:
 
+![image](https://github.com/santi8194/ghost-grupo-17/assets/17149432/71f629ac-f510-4caa-bee6-d04c3ff52755)
 
 Por lo tanto, las dos APIs de automatización se encontraban en un estado de espera perpetua, ya que estaban buscando un campo de texto con un valor de placeholder que no existía.
 
