@@ -8,7 +8,7 @@ Estos escenarios están centrados en las operaciones CRUD de páginas. Tanto en 
 
 ![image](https://github.com/santi8194/ghost-grupo-17/assets/17149432/057cd7c9-9a30-43f4-826a-9cd01aca3274)
 
-Sin embargo, en la versión 4.44.0 de Ghost, este campo de entrada su valor en el placeholder es de _Page title_, es decir, con _title _en minúscula, como se muestra en la imagen:
+Sin embargo, en la versión 4.44.0 de Ghost, este campo de entrada su valor en el placeholder es de _Page title_, es decir, con _title_ en minúscula, como se muestra en la imagen:
 
 ![image](https://github.com/santi8194/ghost-grupo-17/assets/17149432/71f629ac-f510-4caa-bee6-d04c3ff52755)
 
