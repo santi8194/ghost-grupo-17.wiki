@@ -1,6 +1,6 @@
 # Resultados por escenario
 
-## P1 al P10
+## P01 al P10
 Estos escenarios están centrados en las operaciones CRUD de post y de páginas. Tanto en Kraken como en Cypress, todos estos escenarios presentan un fallo común en un paso específico: la creación de un/a post/página. Este problema se debe a que, en la versión 3.41.1 de Ghost, se busca el campo de entrada del título utilizando el valor que tiene en su placeholder, el cual es _Post Title_ para post _Page Title_ para páginas, tal como se puede observar en las imagenes:
 
 ![image](https://github.com/santi8194/ghost-grupo-17/assets/17149432/b22c8f5d-5c7a-483b-a5ab-f5577f48d38b)
