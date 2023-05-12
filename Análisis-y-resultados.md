@@ -30,10 +30,10 @@ el escenario intenta buscar la opción de menu "Staff" y esta no existe
 ![P14 1 Login v4 44 0](https://github.com/santi8194/ghost-grupo-17/assets/123476242/d53ba5e8-43bf-46ed-9d2e-569e98393099)
 
 ## P16 al P20
-Las pruebas de P16 a P20 fallaron por 2 razones principalmente. La primera es porque ya no existe una pestaña llamada *Staff* para administrar los participantes en  la elaboración de la página web, ahora esta sección se llama *Members* (las *apps* de pruebas no encuentran la sección) y cumplen con las mismas funcionalidades.
+Las pruebas de P16 a P20 fallaron por 2 razones principalmente. La primera es porque en la versión 4.44.0 ya no existe una pestaña llamada *Staff* para administrar los participantes en  la elaboración de la página web, ahora esta sección se llama *Members* (Las APIs de automatización no encuentran la sección) y cumplen con las mismas funcionalidades.
 
 ![Ejemplo falla 1](https://github.com/santi8194/ghost-grupo-17/assets/124003683/1cd359b9-f290-479b-a810-3397d2c235f1)
 
-La segunda razón por la que fallaron las pruebas (en especial de P18 a P20) es porque la gestión de los URL del sitio que se está creando ya no se manejan desde la sección *Design*, ahora esta sección es para configurar aspectos estéticos de la página. La gestión de URLs se realiza desde una sección llamada *Navigator* que se encuentra dentro de *Settings* (las *apps* de pruebas entran a la sección equivocada).
+La segunda razón por la que fallaron las pruebas (en especial de P18 a P20) es porque la gestión de las URL del sitio que se está creando ya no se manejan desde la sección *Design*, ahora esta sección es para configurar aspectos estéticos de la página. La gestión de URLs se realiza desde una sección llamada *Navigator* que se encuentra dentro de *Settings* (Las APIs de automatización entran a la sección equivocada).
 
 ![Ejemplo falla 2](https://github.com/santi8194/ghost-grupo-17/assets/124003683/ffaea708-35d2-4e52-9d66-5010a3932487)
