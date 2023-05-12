@@ -17,7 +17,7 @@ Por lo tanto, las dos APIs de automatización se encontraban en un estado de esp
 ## P11 al P15
 •	Cypress: los escenarios de creación, actualización y eliminación de TAGS se ejecutaron sin error.
 <p>
-•	Kraken: los escenarios de creación, actualización y eliminación de TAGS se ejecutaron con errores puesto que no se contaba con nombre en el botón "save"y se ha utilizado los estilos para el JavaScript y estos han cambiado con respecto a la nueva versión.
+•	Kraken:  los escenarios de creación, actualización y eliminación de TAGS se ejecutaron con errores puesto que se ha utilizado la búsqueda del botón "save" por el “class” y estos han cambiado con respecto a la nueva versión.
 
 el escenario intenta buscar el boton "save" por "class" y esta ha cambiado
 ![P13 4 Información tag v4 44 0](https://github.com/santi8194/ghost-grupo-17/assets/123476242/8e0a8b84-9da0-429b-b82d-e1a6bfd3f37a)
