@@ -30,7 +30,7 @@ el escenario intenta buscar la opción de menu "Staff" y esta no existe
 ![P14 1 Login v4 44 0](https://github.com/santi8194/ghost-grupo-17/assets/123476242/d53ba5e8-43bf-46ed-9d2e-569e98393099)
 
 ## P16 al P20
-Las pruebas de P16 a P20 fallaron por 2 razones principalmente. La primera es porque en la versión 4.44.0 ya no existe una pestaña llamada *Staff* para administrar los participantes en  la elaboración de la página web, ahora esta sección se llama *Members* (Las APIs de automatización no encuentran la sección) y cumplen con las mismas funcionalidades.
+Las pruebas de los escenarios P16 a P20 fallaron por 2 razones principalmente, tanto en Cypress como en Kraken. La primera es porque en la versión 4.44.0 ya no existe una pestaña llamada *Staff* para administrar los participantes en  la elaboración de la página web, ahora esta sección se llama *Members* (Las APIs de automatización no encuentran la sección) y cumplen con las mismas funcionalidades.
 
 ![Ejemplo falla 1](https://github.com/santi8194/ghost-grupo-17/assets/124003683/1cd359b9-f290-479b-a810-3397d2c235f1)
 
