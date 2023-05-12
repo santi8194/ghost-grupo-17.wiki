@@ -5,6 +5,7 @@ Al correr los escenarios P1 la P5 en la nueva versión de Ghost 4.44.0, todos fa
 
 ## P11 al P15
 •	Cypress: los escenarios de creación, actualización y eliminación de TAGS se ejecutaron sin error
+<p>
 •	Kraken: los escenarios de creación, actualización y eliminación de TAGS se ejecutaron con errores puesto que no se contaba con nombre en el botón salvar y se ha utilizado los estilos para el JavaScript y este ha cambia con respecto a la nueva versión
 
 el esencario buscar el boton save por "class" y esta ha cambiado
