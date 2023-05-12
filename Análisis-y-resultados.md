@@ -38,3 +38,11 @@ Las pruebas de los escenarios P16 a P20 fallaron por 2 razones principalmente, t
 La segunda razón por la que fallaron las pruebas (en especial de P18 a P20) es porque la gestión de las URL del sitio que se está creando ya no se manejan desde la sección *Design*, ahora esta sección es para configurar aspectos estéticos de la página. La gestión de URLs se realiza desde una sección llamada *Navigator* que se encuentra dentro de *Settings* (Las APIs de automatización entran a la sección equivocada).
 
 ![Ejemplo falla 2](https://github.com/santi8194/ghost-grupo-17/assets/124003683/ffaea708-35d2-4e52-9d66-5010a3932487)
+
+# Análisis
+
+* Un cambio tan pequeño como sustituir una letra mayúscula por una minúscula puede afectar todo un escenario de pruebas, e incluso varios. Por lo tanto, las pruebas que dependen de la interfaz de usuario son muy suceptibles a los cambios.
+
+* El fallo en la mayoría de escenarios nos demuestra que si hubo varios cambios en la interfaz de usuario, pero también hubo cambios a nivel funcional, ya que en la v3.41.1, Ghost se encarga de crear un usuario por defecto, mientras que en la v4.44.0 este usuario no es creado. 
+
+* Aunque no fueron muchos, también se presentaron cambios en la distribución de funcionalidades, en la interfaz, por ejemplo en la v3.41.1 la modificación de los links de navegación del sitio se hacen en la pestaña _Design_, pero en la v4.44.0 esto mismo se hace en la sección _Navigator_ de la sección _Settings_.
